@@ -19,9 +19,9 @@ Every entry is a `url` source pinned to a release tag of its source repository:
 
 | Plugin | Repository | Path | Ref |
 | --- | --- | --- | --- |
-| `agentflow` | `sentimony/agentic-workflow` | `.` | `v0.0.34` |
-| `skills` | `sentimony/skills` | `.` | `v0.0.116` |
-| `cross-agent` | `sentimony/cross-agent` | `.` | `v0.0.14` |
+| `agentflow` | `sentimony/agentic-workflow` | `.` | `v0.0.35` |
+| `skills` | `sentimony/skills` | `.` | `v0.0.118` |
+| `cross-agent` | `sentimony/cross-agent` | `.` | `v0.0.15` |
 
 ## Rules
 
