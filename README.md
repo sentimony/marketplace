@@ -3,15 +3,15 @@
 Public plugin marketplace of sentimony: one place to install Sentimony agent skills as Claude
 Code and Codex plugins.
 
-Version: `v0.0.27`
+Version: `v0.0.28`
 
 ## Plugins
 
 | Plugin | Version | Skills |
 | --- | --- | --- |
-| [cross-agent](https://github.com/sentimony/cross-agent) | 0.0.15 | `cross-agent` |
-| [agentic-workflow](https://github.com/sentimony/agentic-workflow) | 0.0.35 | `resolve-issue`, `resolve-pr`, `resolve-ci`, `resume-task`, `specify`, `plan-craft`, `implement`, `verify`, `cr-request`, `cr-received`, `finalize` |
-| [skills](https://github.com/sentimony/skills) | 0.0.118 | `scope-triage`, `doc-preview`, `plan-craft`, `implement`, `subagents-implement`, `worktree-isolation`, `parallel-agents`, `tdd`, `request-review`, `cross-review`, `received-review`, `debug`, `playwright-debug`, `agent-browser-debug`, `verify-gate`, `finalize`, `typescript`, `frontend-craft`, `vitest`, `echarts`, `prose-craft`, `dashfix`, `negafix`, `maintain-agents-md`, `commit-all`, `gh-switch`, `secret-hygiene`, `skill-crafting`, `session-learnings`, `transfer-context` |
+| [cross-agent](https://github.com/sentimony/cross-agent) | 0.0.16 | `cross-agent` |
+| [agentic-workflow](https://github.com/sentimony/agentic-workflow) | 0.0.37 | `agentic-workflow`, `resolve-issue`, `resolve-pr`, `resolve-ci`, `resume-task`, `specify`, `plan-craft`, `implement`, `verify`, `cr-request`, `cr-received`, `finalize` |
+| [skills](https://github.com/sentimony/skills) | 0.0.121 | `scope-triage`, `doc-preview`, `plan-crafting`, `inline-plan-dev`, `subagents-implement`, `worktree-isolation`, `parallel-agents`, `tdd`, `cross-review`, `request-review`, `received-review`, `debug`, `verify-gate`, `branch-finish`, `prose-craft`, `dashfix`, `negafix`, `skill-crafting`, `echarts`, `playwright-debug`, `agent-browser-debug`, `commit-all`, `gh-switch`, `frontend-craft`, `vitest`, `typescript`, `maintain-agents-md`, `secret-hygiene`, `session-learnings`, `transfer-context`, `skills-workflow` |
 
 Both Claude Code and Codex entries use a `url` source with a release tag `ref`: the
 plugin manifests and `skills/` directory live at the root of each source repository. The plugin names are
@@ -20,9 +20,9 @@ plugin manifests and `skills/` directory live at the root of each source reposit
 A `git-subdir` source with `path: "."` is not used: Claude Code 2.1.322 installs only the
 top-level files of the repository from it (no `skills/`).
 
-Installation from these pins was checked on 2026-11-15 in throwaway configs: Claude Code
-2.1.325 and Codex 0.169.0 install all three plugins with their skills (cross-agent 1,
-skills 30, agentflow 11). Skill invocation inside the hosts and Antigravity remain
+Installation from these pins was checked on 2026-12-02 in throwaway configs: Claude Code
+2.1.334 and Codex 0.172.0 install all three plugins with their skills (cross-agent 1,
+skills 31, agentflow 12). Skill invocation inside the hosts and Antigravity remain
 unverified; the host validation matrix is tracked in
 [agentic-workflow issue 29](https://github.com/sentimony/agentic-workflow/issues/29).
 
@@ -55,9 +55,9 @@ codex plugin add cross-agent@sentimony
 Antigravity (`agy` installs from the repository URL; the `/tree/<tag>` form pins the release tag):
 
 ```sh
-agy plugin install https://github.com/sentimony/agentic-workflow/tree/v0.0.35
-agy plugin install https://github.com/sentimony/skills/tree/v0.0.118
-agy plugin install https://github.com/sentimony/cross-agent/tree/v0.0.15
+agy plugin install https://github.com/sentimony/agentic-workflow/tree/v0.0.37
+agy plugin install https://github.com/sentimony/skills/tree/v0.0.121
+agy plugin install https://github.com/sentimony/cross-agent/tree/v0.0.16
 ```
 
 Since `v0.0.23`, `session-learnings` (formerly in `agentflow`) and `transfer-context`
