@@ -11,9 +11,9 @@
       "source": {
         "source": "url",
         "url": "https://github.com/sentimony/agentic-workflow.git",
-        "ref": "v0.0.35"
+        "ref": "v0.0.36"
       },
-      "version": "0.0.35",
+      "version": "0.0.36",
       "description": "Agentic workflow skills for one change from request to merge: specify the design, craft the plan, implement it, verify with evidence, request and resolve an independent code review, and finalize the branch.",
       "category": "development",
       "keywords": [
@@ -33,9 +33,9 @@
       "source": {
         "source": "url",
         "url": "https://github.com/sentimony/skills.git",
-        "ref": "v0.0.118"
+        "ref": "v0.0.121"
       },
-      "version": "0.0.118",
+      "version": "0.0.121",
       "description": "A collection of agent skills for Claude Code, Codex and other AI coding agents.",
       "category": "development",
       "keywords": [
@@ -68,9 +68,9 @@
       "source": {
         "source": "url",
         "url": "https://github.com/sentimony/cross-agent.git",
-        "ref": "v0.0.15"
+        "ref": "v0.0.16"
       },
-      "version": "0.0.15",
+      "version": "0.0.16",
       "description": "Delegate consultations and installed skills to explicitly configured agent CLIs with persistent task and provider session identities.",
       "category": "development",
       "keywords": [
