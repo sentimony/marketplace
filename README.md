@@ -10,7 +10,7 @@ Version: `v0.0.28`
 | Plugin | Version | Skills |
 | --- | --- | --- |
 | [cross-agent](https://github.com/sentimony/cross-agent) | 0.0.16 | `cross-agent` |
-| [agentic-workflow](https://github.com/sentimony/agentic-workflow) | 0.0.36 | `agentic-workflow`, `resolve-issue`, `resolve-pr`, `resolve-ci`, `resume-task`, `specify`, `plan-craft`, `implement`, `verify`, `cr-request`, `cr-received`, `finalize` |
+| [agentic-workflow](https://github.com/sentimony/agentic-workflow) | 0.0.37 | `agentic-workflow`, `resolve-issue`, `resolve-pr`, `resolve-ci`, `resume-task`, `specify`, `plan-craft`, `implement`, `verify`, `cr-request`, `cr-received`, `finalize` |
 | [skills](https://github.com/sentimony/skills) | 0.0.121 | `scope-triage`, `doc-preview`, `plan-crafting`, `inline-plan-dev`, `subagents-implement`, `worktree-isolation`, `parallel-agents`, `tdd`, `cross-review`, `request-review`, `received-review`, `debug`, `verify-gate`, `branch-finish`, `prose-craft`, `dashfix`, `negafix`, `skill-crafting`, `echarts`, `playwright-debug`, `agent-browser-debug`, `commit-all`, `gh-switch`, `frontend-craft`, `vitest`, `typescript`, `maintain-agents-md`, `secret-hygiene`, `session-learnings`, `transfer-context`, `skills-workflow` |
 
 Both Claude Code and Codex entries use a `url` source with a release tag `ref`: the
@@ -55,7 +55,7 @@ codex plugin add cross-agent@sentimony
 Antigravity (`agy` installs from the repository URL; the `/tree/<tag>` form pins the release tag):
 
 ```sh
-agy plugin install https://github.com/sentimony/agentic-workflow/tree/v0.0.36
+agy plugin install https://github.com/sentimony/agentic-workflow/tree/v0.0.37
 agy plugin install https://github.com/sentimony/skills/tree/v0.0.121
 agy plugin install https://github.com/sentimony/cross-agent/tree/v0.0.16
 ```
