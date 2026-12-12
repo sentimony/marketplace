@@ -36,7 +36,8 @@ Every entry is a `url` source pinned to a release tag of its source repository:
   `policy` and `category`.
 - After a release tag in a source repository, bump the `ref` of its entries in both files,
   the Claude Code `version`, the table above, the `README.md` plugin table, and the tags in the
-  README Antigravity `agy plugin install` commands with a patch release of this repository.
+  README Antigravity `agy plugin install` commands with a patch release of this repository;
+  that release also moves the README `Version:` line to its own new tag.
   A `ref` always names an existing tag, never a branch.
 - Before merging, install the changed plugins from the branch in a throwaway config:
   `CLAUDE_CONFIG_DIR=<tmp> claude plugin marketplace add <checkout>` and
