@@ -5,7 +5,7 @@ marketplace files and no plugin code; plugins live in their source repositories.
 
 ## Branches and pull requests
 
-- Work on a branch named `YYMMDDHHMM-dev-session` (date and time it was created), never on
+- Work on a branch named `YYMMDDtHHMM-dev-session` (date and time it was created), never on
   `main`: `main` rejects direct pushes.
 - Open a pull request into `main`. The only merge method is squash merge; the branch is deleted
   after the merge.
